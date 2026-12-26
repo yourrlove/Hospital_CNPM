@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/card.svg" alt="Hospital_CNPM — Desktop hospital system" width="100%">
+</p>
+
 # Hospital_CNPM
 
 Desktop hospital management system built with C# WinForms, split into UI, business
