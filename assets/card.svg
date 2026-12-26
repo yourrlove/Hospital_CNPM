@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="Hospital_CNPM">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1324"/>
+      <stop offset="1" stop-color="#101c31"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#60a5fa" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#60a5fa" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#ffffff" opacity="0.05"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="638" height="298" rx="18" fill="url(#bg)" stroke="#ffffff" stroke-opacity="0.09" stroke-width="2"/>
+  <rect x="1" y="1" width="638" height="298" rx="18" fill="url(#dots)"/>
+  <circle cx="575" cy="35" r="195" fill="url(#glow)"/>
+
+  <rect x="32" y="30" width="54" height="54" rx="14" fill="#60a5fa" fill-opacity="0.14" stroke="#60a5fa" stroke-opacity="0.55" stroke-width="1.5"/>
+  <g transform="translate(45,43) scale(1.1667)" fill="none" stroke="#60a5fa" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 8v8M8 12h8"/>
+  </g>
+
+  <text x="100" y="53" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#60a5fa">DESKTOP HOSPITAL SYSTEM</text>
+  <text x="100" y="81" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="30" font-weight="800" fill="#f8fafc">Hospital_CNPM</text>
+
+  <text x="32" y="136" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="16.5" fill="#9fb0c6">C# WinForms app with doctor, reception, pharmacist</text>
+  <text x="32" y="160" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="16.5" fill="#9fb0c6">and cashier modules on EF Core.</text>
+
+  <rect x="32" y="240" width="42" height="30" rx="15" fill="#60a5fa" fill-opacity="0.14" stroke="#60a5fa" stroke-opacity="0.5" stroke-width="1"/><text x="45" y="260" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="12.5" font-weight="600" fill="#60a5fa">C#</text>
+  <rect x="82" y="240" width="90" height="30" rx="15" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.11" stroke-width="1"/><text x="95" y="260" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="12.5" font-weight="600" fill="#cbd5e1">WinForms</text>
+  <rect x="180" y="240" width="82" height="30" rx="15" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.11" stroke-width="1"/><text x="193" y="260" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="12.5" font-weight="600" fill="#cbd5e1">EF Core</text>
+  <rect x="270" y="240" width="106" height="30" rx="15" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.11" stroke-width="1"/><text x="283" y="260" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="12.5" font-weight="600" fill="#cbd5e1">SQL Server</text>
+</svg>
